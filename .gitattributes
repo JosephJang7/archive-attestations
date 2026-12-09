@@ -1,0 +1,3 @@
+# Store every file byte-for-byte (no line-ending conversion), so a clone of this
+# repository is identical to the files that were stamped.
+* -text
