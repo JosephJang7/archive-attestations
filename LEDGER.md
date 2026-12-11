@@ -4,4 +4,5 @@ Each row fingerprints one UTC day of the archive. `root` covers every file and l
 
 | Date (UTC) | Feeds | Files | Root |
 |---|---|---|---|
+| 2026-12-10 | 13 | 749 | `9eff0dc55ac3341b9b6c4720b2d89e3c5c7aed6a4ff7dbc9e6add1f39f3ad1c7` |
 | 2026-12-09 | 12 | 73 | `df78d2742aa05fa8b0d3114e93268f6287c4dee44f1f6e179befac86b276058d` |
