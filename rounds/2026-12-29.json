@@ -1,0 +1,16 @@
+{
+ "about": "Forecasting round committed before its outcomes existed. The questions file whose SHA-256 is above is revealed in rounds/<round>/ after scoring (held-back rounds stay private).",
+ "baseline_sha256": "6132cd519a16ef37cc536a28c8bd0196f0fb97b1497f64b493a4b5a43d9704e2",
+ "code_sha256": "dd3a100dfcd9776fe328bd3f59b404ffef958bff9c8923363c1565a5456e9ea8",
+ "cutoff": "2026-12-29T00:00:00+00:00",
+ "held_back": false,
+ "n_questions": 116,
+ "questions_sha256": "1907cb19fae11657e454b332cec72ea6ebe23bd199a4ceb39aa5b753adc1e93a",
+ "round": "2026-12-29",
+ "set_at": "2026-12-29T00:30:46+00:00",
+ "version": 1,
+ "window": [
+  "2026-12-30",
+  "2027-01-05"
+ ]
+}
